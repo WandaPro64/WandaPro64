@@ -79,10 +79,10 @@ Here are some of the technologies and tools I enjoy working with:
 
 ## 📬 Connect with Me
 
-- 💼 LinkedIn:
-- 📸 **Instagram:** https://www.instagram.com/wanda.pro.64/
+- 💼 **LinkedIn:** https://www.linkedin.com/in/wanda-lusizi-kamanga-98b32b452
+<!-- 📸 **Instagram:** https://www.instagram.com/wanda.pro.64/
 - 📘 **Facebook:** https://web.facebook.com/wanda.pro.64
-- 📧 **Email:** wandalusizi@gmail.com
+- 📧 **Email:** wandalusizi@gmail.com -->
 
 ---
 
