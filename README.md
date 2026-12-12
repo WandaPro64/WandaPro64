@@ -72,7 +72,7 @@ Here are some of the technologies and tools I enjoy working with:
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=WandaPro64&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Graph" />
+  <img src="https://gitshine.com/graph?username=WandaPro64&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Graph" />
 </p>
 
 ---
@@ -80,9 +80,9 @@ Here are some of the technologies and tools I enjoy working with:
 ## 📬 Connect with Me
 
 - 💼 **LinkedIn:** https://www.linkedin.com/in/wanda-lusizi-kamanga-98b32b452
+- 📧 **Email:** wandalusizi@gmail.com
 <!-- 📸 **Instagram:** https://www.instagram.com/wanda.pro.64/
-- 📘 **Facebook:** https://web.facebook.com/wanda.pro.64
-- 📧 **Email:** wandalusizi@gmail.com -->
+- 📘 **Facebook:** https://web.facebook.com/wanda.pro.64 -->
 
 ---
 
